@@ -1,27 +1,28 @@
 # Steve Musili Portfolio
 
-A personal portfolio web page that describes my background, skills, projects I have done, and contact information.
+A personal portfolio website that describes my background, skills, projects and contact information, built with React and Tailwind CSS.
 
 ## Live Demo Link
 
-[View my portfolio on GitHub pages](https://stevemusili.github.io/stevemusili-portfolio/)
+https://stevemusili-portfolio.vercel.app/
 
 ## Features 
 
-- Home section with a short introduction
-- About Me section with a short bio and avatar
-- Skills section rendered on the page using JavaScript
-- Projects section rendered on the page using JavaScript
-- Project cards displays project title, description, and technologies used
-- Contact section with email and GitHub link
-- Hover effects on buttons, images, links, and project cards
-- Dark and Orangered-themed design
+- Responsive navigation bar with a mobile menu
+- Hero section with a photo and introduction
+- About Me section
+- Skills grouped into Frontend, Backend and Tools
+- Project cards with screenshots, descriptions technologies, code links and live demos
+- Contact section with email, GitHub and LinkedIn links
+- Footer with a back-to-top link
 
 ## Technologies Used
 
-- HTML
-- CSS
+- React
+- Vite
+- Tailwind CSS
 - JavaScript
+- React Icons
 
 ## How to Run the Project Locally
 
@@ -29,21 +30,37 @@ A personal portfolio web page that describes my background, skills, projects I h
 
 ```
 git clone https://github.com/stevemusili/stevemusili-portfolio.git
-
 ```
 
 2. Open the project folder.
 
 ```
 cd stevemusili-portfolio
-
 ```
 
-3. Open 'index.html' in your browser.
+3. Install the dependecies
 
-## What I Learned
+```
+npm install
+```
 
-Through this project, I have learned how to structure a portfolio webpage using HTML and style it using CSS. I also learned how to use JavaScript arrays, objects and loops to insert skills and project cards on the webpage.
+4. Start the development server, then open the address shown in the terminal.
+
+```
+npm run dev
+```
+
+## Project Structure
+
+```
+src/
+├── assets/        Images and icons
+├── components/    Layout, section and UI components
+├── data/          Skills and project content
+├── App.jsx
+├── index.css      Tailwind and theme colours
+└── main.jsx
+```
 
 ## License
 
