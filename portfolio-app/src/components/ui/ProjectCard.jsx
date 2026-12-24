@@ -1,6 +1,6 @@
 function ProjectCard({ project }) {
     return (
-        <div className="flex flex-col rounded-xl bg-card p-4">
+        <div className="flex flex-col rounded-xl bg-gray-100 p-4">
             <img 
                 src={project.image}
                 alt={`${project.title} screenshot`}
@@ -15,21 +15,23 @@ function ProjectCard({ project }) {
             {project.team && <p className="mt-2 text-sm">{project.team}</p>}
             {project.role && <p className="mt-2 text-sm font-semibold">{project.role}</p>}
 
-            <ul className="mt-4 flex flex-wrap gap-2">
-                {project.tech.map((item) => (
-                    <li key={item} className="rounded-full border border-primary px-3 py-1 text-sm">
-                        {item}
-                    </li>
-                ))}
-            </ul>
+            <div className="mt-auto pt-4">
+                <ul className="flex flex-wrap gap-2">
+                    {project.tech.map((item) => (
+                        <li key={item} className="rounded-full border border-primary px-3 py-1 text-sm">
+                            {item}
+                        </li>
+                    ))}
+                </ul>
 
-            <div className="flex gap-4 pt-4 font-semibold text-primary">
-                {project.code && (
-                    <a href={project.code} target="_blank" rel="noreferrer">Code</a>
-                )}
-                {project.demo && (
-                    <a href={project.demo} target="_blank" rel="noreferrer">Live Demo</a>
-                )}
+                <div className="mt-4 flex gap-4 pt-4 font-semibold text-primary">
+                    {project.code && (
+                        <a href={project.code} target="_blank" rel="noreferrer">Code</a>
+                    )}
+                    {project.demo && (
+                        <a href={project.demo} target="_blank" rel="noreferrer">Live Demo</a>
+                    )}
+                </div>
             </div>
         </div>
     );

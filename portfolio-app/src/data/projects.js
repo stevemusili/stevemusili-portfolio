@@ -5,7 +5,7 @@ import harambeeImg from "../assets/images/harambee.png";
 const projects = [
     {
         title: "StockTrack",
-        description: "The inventory management system is a web-based application that allows businesses to monitor available stock, add, update, and remove products, track inventory movement, and record stock-in and stock-out transactions. This platform provides a centralized way to track inventory and maintain accurate records.",
+        description: "A web app for tracking stock levels, products and stock-in and stock-out transactions.",
         image: stocktrackImg,
         tech: ["JavaScript", "CSS", "HTML"],
         code: "https://github.com/stevemusili/stock-track.git",
@@ -13,7 +13,7 @@ const projects = [
     },
     {
         title: "Supplier Management System",
-        description: "The Supplier Management System is a web-based application that allows administrators to register, manage, and monitor suppliers in one centralized platform. The system enables administrators to track supplier status, view supplier records, add new suppliers, and update supplier details.",
+        description: "A web app where administrators add, update and track suppliers in one place.",
         image: suppliermanagementsystemImg,
         tech: ["React", "JavaScript", "Vercel", "Firebase", "Tailwind CSS"],
         code: "https://github.com/stevemusili/supplier-management-system",
@@ -21,7 +21,7 @@ const projects = [
     },
     {
         title: "Harambee",
-        description: "Pull together. Fund together. A crowdfunding web app for creative projects, community causes and business ideas in Kenya. Creators post a project with a goal and a deadline. Backers browse, comment and pledge with M-Pesa.",
+        description: "A crowdfunding app for Kenyan projects, where backers pledge with M-Pesa.",
         image: harambeeImg,
         tech: ["React", "JavaScript", "FastAPI", "Vercel", "Firebase", "Tailwind CSS"],
         code: "https://github.com/JosephNjuguna/harambee-frontend.git",
